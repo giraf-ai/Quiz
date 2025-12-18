@@ -1,0 +1,8 @@
+
+body { font-family: system-ui, sans-serif; margin: 0; background: #f7f7f9; }
+.container { max-width: 900px; margin: 0 auto; padding: 16px; }
+.card { background: white; padding: 16px; border-radius: 8px; box-shadow: 0 2px 6px rgba(0,0,0,0.08); margin-bottom: 12px; }
+input, select, button, textarea { padding: 8px; margin: 4px 0; }
+button { cursor: pointer; }
+.flex { display: flex; gap: 8px; align-items: center; }
+.grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
